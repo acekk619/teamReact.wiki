@@ -10,6 +10,9 @@ Firebaseのホスティング機能を使い、Reactアプリを公開する方�
 3. 普通にReactアプリを作る
 4. npm install -g firebase-tools
 5. firebase login
+
+   Cloud9の場合は、オプションとして --no-localhost を後ろにつける事
+
 6. firebase init
    * HostingとDabase Rulesをスペースキーで選ぶこと！
    * デフォルトプロジェクトを事前にFirebaseで作ってたものにする
